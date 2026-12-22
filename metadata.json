@@ -1,0 +1,6 @@
+{
+  "name": "ClinicPDF",
+  "description": "Auto-update Center Name to Serum Digital Health Care and Address to Masumganj in uploaded prescription PDFs, with live preview, export, and GitHub-ready web page.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

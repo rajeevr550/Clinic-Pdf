@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">ClinicPDF</string>
+    <string name="tab_editor">PDF Editor</string>
+    <string name="tab_web_github">Web &amp; GitHub</string>
+    <string name="default_center_name">Serum Digital Health Care</string>
+    <string name="default_address">Masumganj</string>
+    <string name="upload_pdf">Upload PDF</string>
+    <string name="save_pdf">Save PDF</string>
+    <string name="share_pdf">Share PDF</string>
+    <string name="load_sample">Sample PDF</string>
+</resources>
